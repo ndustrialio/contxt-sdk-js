@@ -46,7 +46,7 @@ class EdgeNodes {
    *
    * @example
    * contxtSdk.coordinator.edgeNodes
-   *   .get('59270c25-4de9-4b22-8e0b-ab287ac344ce', 'abc123')
+   *   .get('36b8421a-cc4a-4204-b839-1397374fb16b', 'abc123')
    *   .then((edgeNode) => console.log(edgeNode))
    *   .catch((err) => console.log(err));
    */
