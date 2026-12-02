@@ -139,7 +139,7 @@ METHOD: GET
 **Example**  
 ```js
 contxtSdk.facilities.costCenters
-  .getAllByOrganizationId('59270c25-4de9-4b22-8e0b-ab287ac344ce')
+  .getAllByOrganizationId('36b8421a-cc4a-4204-b839-1397374fb16b')
   .then((costCenters) => console.log(costCenters))
   .catch((err) => console.log(err));
 ```
